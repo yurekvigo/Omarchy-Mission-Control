@@ -114,6 +114,12 @@ freeze: the pictures stay marked stale and the overview visits the
 workspaces itself the next time it is opened. Without `owe`, or with a still
 wallpaper, it freezes as described.
 
+The backdrop's blur comes from Hyprland, which has one blur setting for
+everything, and Omarchy leaves it off unless a Glassy look is on. `open()`
+therefore switches it on (`hl.config`, size 3, two passes) for as long as the
+overview is open; the config reload in `close()` restores the computer's own
+setting.
+
 The overview's backdrop is the blurred desktop, so a workspace visited behind
 it would show through. When the overview refreshes the pictures itself, it
 waits 0.35 s for its opening to settle and then lays the same still picture

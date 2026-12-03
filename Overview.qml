@@ -186,6 +186,11 @@ Item {
     connectHelper()
     opened = true
     sideSwipes("workspace")
+    // The backdrop's blur: Hyprland has one blur setting for everything, and
+    // Omarchy leaves it off unless a Glassy look is on, so it is switched on
+    // here for as long as the overview is open. Closing reloads Hyprland's
+    // config, which puts the computer's own blur setting back.
+    hyprEval('hl.config({ decoration = { blur = { enabled = true, size = 3, passes = 2 } } })')
   }
   function close() {
     swipeSwapped = false

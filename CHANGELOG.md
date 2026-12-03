@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.7
+
+- The backdrop is now really blurred. Omarchy keeps Hyprland's blur switched
+  off unless a Glassy look is on, so the windows behind the overview used to
+  show sharp through the tint. The overview now switches the blur on itself
+  for as long as it is open; closing it reloads Hyprland's config, which puts
+  your own blur setting back.
+
 ## 1.0.6
 
 - An animated wallpaper no longer stops for a moment after a theme change.
